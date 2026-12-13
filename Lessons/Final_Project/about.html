@@ -1,45 +1,107 @@
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>About</title>
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <div class="about-page-content">
-      <header class="header">
-        <h1>The Rolling Pin</h1>
-        <nav class="about-navbar">
-          <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="product.html">Product</a></li>
-            <li><a href="about.html">About</a></li>
-          </ul>
-        </nav>
-      </header>
-    </div>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>About Us</title>
+        <link rel="stylesheet" href="styles.css" />
+    </head>
 
-    <main class="about-main">
-      <div class="about-content">
-        <h2>About The Rolling Pin</h2>
-        <p>
-          This is the About page for The Rolling Pin project. You can add more
-          information about your project here.
-        </p>
-      </div>
+    <body>
+        <div class="page-container">
+            <header class="header">
+                <h1>The Rolling Pin</h1>
 
-      <div class="contact-content">
-        <h2>Our Mission</h2>
-        <p>
-          Our mission is to provide high-quality baked goods and create a
-          delightful experience for our customers.
-        </p>
-      </div>
-      <a href="mailto:contact@example.com">Email Our Bakery</a>
-    </main>
+                <nav class="navbar">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="product.html">Product</a></li>
+                        <li><a href="about.html">About</a></li>
+                    </ul>
+                </nav>
+            </header>
+        </div>
 
-    <footer class="footer">
-      <p>© 2026 The Rolling Pin. All rights reserved.</p>
-    </footer>
-  </body>
+        <main class="main-content about-content">
+            <section class="page-title">
+                <h2>About Us</h2>
+                <p>Get to know the Rolling Pin.</p>
+            </section>
+
+            <section class="about-section">
+                <h3>Our Story</h3>
+                <p>
+                    The Rolling Pin was founded in 2020 by a group of baking
+                    enthusiasts who wanted to share their love for freshly baked
+                    goods with the community. We believe that good food brings
+                    people together, and we strive to create memorable
+                    experiences through our products.
+                </p>
+            </section>
+
+            <section class="contact-section">
+                <h3>Contact Us</h3>
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h3>Visit Our Bakery</h3>
+
+                        <p>123 Baker Street</p>
+                        <p>Houston, MN</p>
+
+                        <h3>Business Hours</h3>
+
+                        <p>Monday - Friday: 6:00 AM - 6:00 PM</p>
+                        <p>Saturday: 7:00 AM - 4:00 PM</p>
+                        <p>Sunday: Closed</p>
+
+                        <h3>Email Us</h3>
+                        <p>
+                            <a href="mailto:therollingpin@example.com"
+                                >therollingpin@example.com</a
+                            >
+                        </p>
+                    </div>
+
+                    <div class="contact-form">
+                        <h3>Send Us a Message</h3>
+                        <form>
+                            <label for="name">Name:</label>
+                            <input type="text" id="name" name="name" required />
+
+                            <label for="email">Email:</label>
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                required
+                            />
+
+                            <label for="subject">Subject:</label>
+                            <input
+                                type="text"
+                                id="subject"
+                                name="subject"
+                                required
+                            />
+
+                            <label for="message">Message:</label>
+                            <textarea
+                                id="message"
+                                name="message"
+                                rows="4"
+                                required
+                            ></textarea>
+
+                            <button type="submit" class="btn">
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2026 The Rolling Pin. All rights reserved.</p>
+        </footer>
+    </body>
 </html>
